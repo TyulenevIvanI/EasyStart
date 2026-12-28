@@ -32,7 +32,7 @@ npm.cmd run dev
 
 Откройте [http://127.0.0.1:5173](http://127.0.0.1:5173).
 
-При повторном запуске достаточно выполнить `docker compose up -d --wait` и `npm.cmd run dev`. Для остановки приложения нажмите Ctrl+C, для остановки базы — `docker compose stop`.
+При повторном запуске достаточно выполнить `docker compose up -d --wait` и `npm.cmd run dev`. Для остановки приложения нажмите Ctrl+C, для остановки базы - `docker compose stop`.
 
 ## Демонстрационные аккаунты
 
