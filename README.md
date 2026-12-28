@@ -2,7 +2,7 @@
 
 EasyStart - веб-приложение для адаптации новых сотрудников, управления планами и отслеживания выполнения задач.
 
-**Стек:** Vue.js 3, Vue Router, Vite, Node.js, Express, PostgreSQL, Docker.
+**Стек:** Vue.js, Vue Router, Vite, Node.js, Express, PostgreSQL, Docker.
 
 ## Возможности
 
@@ -16,23 +16,10 @@ EasyStart - веб-приложение для адаптации новых с�
 
 ## Запуск
 
-Необходимы Git, Node.js (20.19+ или 22.12 и выше), npm и запущенный Docker Desktop.
+Необходимы Git, Node.js, npm и запущенный Docker Desktop.
 
-Выполните в PowerShell:
 
-```powershell
-git clone https://github.com/TyulenevIvanI/EasyStart.git
-cd EasyStart
-npm.cmd ci
-Copy-Item .env.example .env
-docker compose up -d --wait
-npm.cmd run db:init
-npm.cmd run dev
-```
-
-Откройте [http://127.0.0.1:5173](http://127.0.0.1:5173).
-
-При повторном запуске достаточно выполнить `docker compose up -d --wait` и `npm.cmd run dev`. Для остановки приложения нажмите Ctrl+C, для остановки базы - `docker compose stop`.
+Порт: [http://127.0.0.1:5173](http://127.0.0.1:5173).
 
 ## Демонстрационные аккаунты
 
